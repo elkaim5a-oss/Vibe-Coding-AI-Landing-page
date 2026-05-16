@@ -1,0 +1,6 @@
+{
+  "name": "Mokmelat Engineering",
+  "description": "Professional landing page for Adel Basiouny, owner of Mokmelat company in KSA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
